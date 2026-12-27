@@ -1,0 +1,9 @@
+  {
+     "version": "4.1.0",
+     "published_at": "2026-12-27T23:50:41+00:00",
+     "url": "https://github.com/SEU_USUARIO/diario-auto-updates/releases/download/v4.1.0/DiarioAuto-4.1.0.exe",
+     "sha256": "01dfd04b1f4ce6b5878d7994f6d27572e69059a1e4e762bd35763b32f97c1831",
+     "size": 80296852,
+     "notes": "Tela inicial mais simples, tutorial em 4 passos e atualizacao automatica online.",
+     "mandatory": false
+   }
